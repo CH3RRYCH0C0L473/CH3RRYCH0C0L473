@@ -10,7 +10,7 @@ $${\color{blue}(๑•̀ㅁ•́๑)✧}$$
 $${\color{blue}Sign \space my \space Atabook \space and \space deco \space my \space tree \space please!}$$
 $${\color{lightblue}If \space you \space want \space to,}$$
 
-. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Atabook](cherrychocolate.atabook.org) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. 
+. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Atabook](cherrychocolate.atabook.org) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My StrawPage](https://cherrychocolates.straw.page) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
 
 . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Tree](https://decomytree.net/t/NMcFjq) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
 
