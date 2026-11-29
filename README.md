@@ -19,7 +19,8 @@ $${\color{blue}Sign \space my \space Atabook \space please! \space If \space you
 <img width="1600" height="730" alt="𝗖𝗮𝗹𝗹 ᵒᶠ 𝗗𝘂𝘁𝘆" src="https://github.com/user-attachments/assets/f1ad6f60-6bac-4419-b81e-12d5b6bef195" />
 
 $${\color{blue}Pony \space town's \space Shea \space Bianchi \space on \space @pt-everypony}$$
-$${\color{blue}One \space of \space Pony \space town's \space prettiest \space pony \space on \space @Ponytowns-rewards \space (Thx \space @sharpfrostcherv \space !)}$$
+$${\color{blue}One \space of \space Pony \space town's \space prettiest \space pony \space on}$$
+$${\color{blue}@Ponytowns-rewards \space (Thx \space @sharpfrostcherv \space !)}$$
 
 $${\color{blue}Some \space info \space about \space me;}$$
 
