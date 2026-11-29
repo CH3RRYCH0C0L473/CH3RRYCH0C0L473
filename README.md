@@ -39,10 +39,11 @@ $${\color{blue}* \space I \space love \space purple, \space pink \space and \spa
 <img width="698" height="92" alt="974184963152648316-Photoroom-fotor-20261129123616" src="https://github.com/user-attachments/assets/e32d12c8-319b-421f-b0f5-afa0b8abb960" />
 <img width="735" height="396" alt="image-fotor-20261129112638" src="https://github.com/user-attachments/assets/661f4a45-ad34-4b10-a9e7-75543c5dfc10" />
 
-<img width="608" height="471" alt="image" src="https://github.com/user-attachments/assets/45ce17f7-031a-4868-813d-d11f3c27be2c" /> 
-<img width="319" height="208" alt="broskii" src="https://github.com/user-attachments/assets/9ca23602-5e69-4165-bd9c-1b120f6cb356" /> 
-<img width="170" height="159" alt="706187095-69d2e318-f565-4436-a587-f0057c2b9063" src="https://github.com/user-attachments/assets/9f3da669-f003-448c-902d-a0d427660b76" /> 
-<img width="255" height="214" alt="2026-11-14_171628" src="https://github.com/user-attachments/assets/6b87dd71-0d60-4a2f-8078-bbdcaf6fa2ca" />
+
+<img width="608" height="471" alt="image (1)" src="https://github.com/user-attachments/assets/b0c641f7-fcea-4633-b21f-c17950560517" />
+<img width="319" height="208" alt="broskii" src="https://github.com/user-attachments/assets/9ca23602-5e69-4165-bd9c-1b120f6cb356" />
+<img width="255" height="214" alt="2026-11-14_171628" src="https://github.com/user-attachments/assets/80a0a030-633e-4678-a332-1433f3a70bc3" />
+<img width="170" height="159" alt="Travis chocopast" src="https://github.com/user-attachments/assets/2d65a0e3-ac0a-4d3a-aeae-38724bc6cd1e" />
 
 $${\color{blue}I'll \space update \space this \space some \space other \space day,,,}$$
 
