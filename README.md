@@ -1,8 +1,10 @@
 # 5W33TCH0C0L4T3.
-<img width="1080" height="1080" alt="Untitled Project-Photoroom (1)-fotor-20261129113828" src="https://github.com/user-attachments/assets/4d007d1f-49b9-4dbb-ab85-c15b3f2635c4" />
+<img width="1071" height="220" alt="Untitled Project-Photoroom (1)-fotor-2026112912250" src="https://github.com/user-attachments/assets/51f05d91-167d-497c-bfe8-312821e66bab" />
+
 
 <img width="735" height="396" alt="first-fotor-2026112911296" src="https://github.com/user-attachments/assets/63be97ce-9469-4fd8-9628-d3857841c6b3" />
-<img width="1200" height="675" alt="Star-Photoroom-fotor-20261129112456" src="https://github.com/user-attachments/assets/75b52aea-b96e-44c3-8656-eaf9783ff0ba" />
+<img width="1000" height="281" alt="Star-Photoroom-fotor-20261129122541" src="https://github.com/user-attachments/assets/80a1be0d-94c2-4def-8256-eb1888d5bd94" />
+
 
 Sign my Atabook please! If you want to, 
 
@@ -22,7 +24,7 @@ Some info about me;
 
 * My favourite colors - Purple, Pink & Green,
 
-<img width="735" height="195" alt="974184963152648316-Photoroom-fotor-20261129113225" src="https://github.com/user-attachments/assets/8168efbe-5d03-4ba3-9627-815f31722644" />
+<img width="735" height="195" alt="974184963152648316-Photoroom-fotor-20261129113225" src="https://github.com/user-attachments/assets/e4d4ce5d-a0ae-42de-8983-926df62e4b90" />
 <img width="735" height="396" alt="image-fotor-20261129112638" src="https://github.com/user-attachments/assets/661f4a45-ad34-4b10-a9e7-75543c5dfc10" />
 
 
