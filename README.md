@@ -13,16 +13,16 @@ $${\color{blue}Sign \space my \space Atabook \space please! \space If \space you
 
 <img width="1600" height="730" alt="𝗖𝗮𝗹𝗹 ᵒᶠ 𝗗𝘂𝘁𝘆" src="https://github.com/user-attachments/assets/f1ad6f60-6bac-4419-b81e-12d5b6bef195" />
 
-Pony town's Shea Bianchi on @pt-everypony
-One of Pony town's prettiest pony on @Ponytowns-rewards (Thx @sharpfrostcherv !)
+$${\color{blue}Pony \space town's \space Shea \space Bianchi \space on \space @pt-everypony}$$
+$${\color{blue}One \space of \space Pony \space town's \space prettiest \space pony \space on \space @Ponytowns-rewards \space (Thx \space @sharpfrostcherv \space !)}$$
 
-Some info about me;
+$${\color{blue}Some \space info \space about \space me;}$$
 
-* I might be slow at resp, cuz I might not know meaning of this or that word, 
+$${\color{blue}* \space I \space might \space be \space slow \space at \space resp, \space cuz \space I \space might \space not \space know \space meaning \space of \space this \space or \space that \space word,}$$
 
-* I'm speaking ONLY English and Russian, but none of them is my native language, like- I don't think I consider any language my native language, y'k,
+$${\color{blue}* \space I'm \space speaking \space ONLY \space English \space and \space Russian, \space but \space none \space of \space them \space is \space my \space native \space language, \space like- \space I \space don't \space think \space I \space consider \space any \space of \space languages \space my \space native \space language, \space y'k,}$$
 
-* My favourite colors - Purple, Pink & Green,
+$${\color{blue}* \space My \space favourite \space colors \space - \space Purple, \space Pink \space & \space Green,}$$
 
 <img width="698" height="92" alt="974184963152648316-Photoroom-fotor-20261129123616" src="https://github.com/user-attachments/assets/e32d12c8-319b-421f-b0f5-afa0b8abb960" />
 <img width="735" height="396" alt="image-fotor-20261129112638" src="https://github.com/user-attachments/assets/661f4a45-ad34-4b10-a9e7-75543c5dfc10" />
