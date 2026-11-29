@@ -9,7 +9,8 @@ Sign my Atabook please! If you want to,
 
 
 <img width="728" height="90" alt="Untitled Project-Photoroom-fotor-20261129112225" src="https://github.com/user-attachments/assets/994720a1-efc6-47cc-b2d0-3a2c9f6f5d76" />
-<img width="572" height="275" alt="info-fotor-20261129123148" src="https://github.com/user-attachments/assets/bd19d292-2cae-48da-bf28-fe87a563eabc" />
+<img width="735" height="396" alt="info-fotor-20261129123333" src="https://github.com/user-attachments/assets/96f72bc7-649e-4900-b76f-bbc2e70b2b00" />
+
 
 <img width="1600" height="730" alt="𝗖𝗮𝗹𝗹 ᵒᶠ 𝗗𝘂𝘁𝘆" src="https://github.com/user-attachments/assets/f1ad6f60-6bac-4419-b81e-12d5b6bef195" />
 
