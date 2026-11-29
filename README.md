@@ -1,7 +1,6 @@
 # 5W33TCH0C0L4T3.
 <img width="1071" height="220" alt="Untitled Project-Photoroom (1)-fotor-2026112912250" src="https://github.com/user-attachments/assets/51f05d91-167d-497c-bfe8-312821e66bab" />
 
-
 <img width="735" height="396" alt="first-fotor-2026112911296" src="https://github.com/user-attachments/assets/63be97ce-9469-4fd8-9628-d3857841c6b3" />
 <img width="1000" height="281" alt="Star-Photoroom-fotor-20261129122541" src="https://github.com/user-attachments/assets/80a1be0d-94c2-4def-8256-eb1888d5bd94" />
 
@@ -10,7 +9,8 @@ Sign my Atabook please! If you want to,
 
 
 <img width="728" height="90" alt="Untitled Project-Photoroom-fotor-20261129112225" src="https://github.com/user-attachments/assets/994720a1-efc6-47cc-b2d0-3a2c9f6f5d76" />
-<img width="540" height="304" alt="info-fotor-20261129112552" src="https://github.com/user-attachments/assets/7a038404-184a-4c90-90fa-5fe9ee72bf49" />
+<img width="572" height="275" alt="info-fotor-20261129123148" src="https://github.com/user-attachments/assets/bd19d292-2cae-48da-bf28-fe87a563eabc" />
+
 <img width="1600" height="730" alt="𝗖𝗮𝗹𝗹 ᵒᶠ 𝗗𝘂𝘁𝘆" src="https://github.com/user-attachments/assets/f1ad6f60-6bac-4419-b81e-12d5b6bef195" />
 
 Pony town's Shea Bianchi on @pt-everypony
