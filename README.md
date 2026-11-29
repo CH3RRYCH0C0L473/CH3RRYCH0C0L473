@@ -23,7 +23,7 @@ $${\color{blue}* \space I \space might \space be \space slow \space at \space re
 $${\color{blue}* \space I'm \space speaking \space ONLY \space English \space and \space Russian, \space but \space none \space of \space them \space is \space my \space native \space language, \space like-}$$
 $${\color{blue}I \space don't \space think \space I \space consider \space any \space of \space languages \space my \space native \space language, \space y'k,}$$
 
-$${\color{blue}* \space My \space favourite \space colors \space - \space Purple, \space Pink \space & \space Green,}$$
+$${\color{blue}* \space My \space favourite \space colors \space are \space Purple, \space Pink \space & \space Green,}$$
 
 <img width="698" height="92" alt="974184963152648316-Photoroom-fotor-20261129123616" src="https://github.com/user-attachments/assets/e32d12c8-319b-421f-b0f5-afa0b8abb960" />
 <img width="735" height="396" alt="image-fotor-20261129112638" src="https://github.com/user-attachments/assets/661f4a45-ad34-4b10-a9e7-75543c5dfc10" />
