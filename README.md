@@ -1,6 +1,8 @@
 # 5W33TCH0C0L4T3.
 <img width="1071" height="220" alt="Untitled Project-Photoroom (1)-fotor-2026112912250" src="https://github.com/user-attachments/assets/51f05d91-167d-497c-bfe8-312821e66bab" />
 
+$${\color{blue}Sorry \space that \space my \space profile \space is \space so \space "varied." \space I \space couldn't \space quite \space decide \space on \space a \space style \space or \space theme.}$$
+
 <img width="735" height="396" alt="first-fotor-2026112911296" src="https://github.com/user-attachments/assets/63be97ce-9469-4fd8-9628-d3857841c6b3" />
 <img width="950" height="117" alt="Star-Photoroom-fotor-20261129123514" src="https://github.com/user-attachments/assets/787ea8f0-e7c1-48d5-8305-04f210617c11" />
 
