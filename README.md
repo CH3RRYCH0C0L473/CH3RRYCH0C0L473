@@ -20,7 +20,8 @@ $${\color{blue}Some \space info \space about \space me;}$$
 
 $${\color{blue}* \space I \space might \space be \space slow \space at \space resp, \space cuz \space I \space might \space not \space know \space meaning \space of \space this \space or \space that \space word,}$$
 
-$${\color{blue}* \space I'm \space speaking \space ONLY \space English \space and \space Russian, \space but \space none \space of \space them \space is \space my \space native \space language, \space like- \space I \space don't \space think \space I \space consider \space any \space of \space languages \space my \space native \space language, \space y'k,}$$
+$${\color{blue}* \space I'm \space speaking \space ONLY \space English \space and \space Russian, \space but \space none \space of \space them \space is \space my \space native \space language, \space like-}$$
+$${\color{blue}I \space don't \space think \space I \space consider \space any \space of \space languages \space my \space native \space language, \space y'k,}$$
 
 $${\color{blue}* \space My \space favourite \space colors \space - \space Purple, \space Pink \space & \space Green,}$$
 
