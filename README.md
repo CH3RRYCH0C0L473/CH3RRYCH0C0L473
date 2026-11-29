@@ -8,6 +8,8 @@ $${\color{blue}(๑•̀ㅁ•́๑)✧}$$
 <img width="950" height="117" alt="Star-Photoroom-fotor-20261129123514" src="https://github.com/user-attachments/assets/787ea8f0-e7c1-48d5-8305-04f210617c11" />
 
 $${\color{blue}Sign \space my \space Atabook \space and \space deco \space my \space tree \space please!}$$
+$${\color{blue}You \space also \space can \space sign \space my \space StarwPage}$$
+$${\color{blue}And/or \space decorate \space my \space tree!}$$
 $${\color{lightblue}If \space you \space want \space to,}$$
 
 . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Atabook](cherrychocolate.atabook.org) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My StrawPage](https://cherrychocolates.straw.page) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
