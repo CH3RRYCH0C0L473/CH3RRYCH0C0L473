@@ -1,4 +1,4 @@
-# CH3RRYCH0C0L473.
+# Hello,
 <img width="1071" height="220" alt="Untitled Project-Photoroom (1)-fotor-2026112912250" src="https://github.com/user-attachments/assets/51f05d91-167d-497c-bfe8-312821e66bab" />
 
 $${\color{blue}Sorry \space that \space my \space profile \space is \space so \space "varied." \space I \space couldn't \space quite \space decide \space on \space a \space style \space or \space theme.}$$
