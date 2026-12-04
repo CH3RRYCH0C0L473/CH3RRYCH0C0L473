@@ -1,4 +1,5 @@
-# $$\color{#83b3d6}\text{"Dude, are you broke or am I worth nothing?"}$$
+
+# <img width="100" height="101" alt="Book   quill - Item Texture-Photoroom (1)" src="https://github.com/user-attachments/assets/2bd9d697-d8c2-46ba-a066-c117f5912b42" /> $$\color{#83b3d6}\text{"Dude, are you broke or am I worth nothing?"}$$
 
 <img width="1280" height="720" alt="Eggchan Github Banner" src="https://github.com/user-attachments/assets/c97e3977-4abf-4c8f-976f-71ade74e59aa" />
 
