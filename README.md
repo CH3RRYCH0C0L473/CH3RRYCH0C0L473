@@ -1,8 +1,9 @@
-$$\color{#83b3d6}\text{"Dude, are you broke or am I worth nothing?"}$$
+###$$\color{#83b3d6}\text{"Dude, are you broke or am I worth nothing?"}$$
 
-. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Atabook](cherrychocolate.atabook.org) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My StrawPage](https://cherrychocolates.straw.page) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
+<img width="1280" height="720" alt="Eggchan Github Banner" src="https://github.com/user-attachments/assets/c97e3977-4abf-4c8f-976f-71ade74e59aa" />
 
-. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Tree](https://decomytree.net/t/NMcFjq) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
+
+
 
 <img width="608" height="471" alt="image (1)" src="https://github.com/user-attachments/assets/b0c641f7-fcea-4633-b21f-c17950560517" />
 <img width="319" height="208" alt="broskii" src="https://github.com/user-attachments/assets/9ca23602-5e69-4165-bd9c-1b120f6cb356" />
