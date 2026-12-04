@@ -6,7 +6,7 @@
 
 <img align="left" width="450" height="309" alt="Removal-784-fotor-2026120421334" src="https://github.com/user-attachments/assets/586f32f0-16a9-4d2c-a334-eeaa699a09fc" /> 
 <div align="right">
-  $\color{#7f80c9}{\text{Dude, \space in \space the \space time \space I \space have \space played \space on \space the \space server \space with \space you, \space you \space made \space me \space neglect \space my \space finals, \space you \space made \space me \space neglect \space my \space family, \space and \space you \space made \space me \space neglect \space my \space sleep. \space This \space is \space more \space than \space just \space a \space game.}}
+  $\color{#7f80c9}{\text{Dude, \space in \space the \space time \space I \space have \space played \space on \space the \space server \space with \space you, \space you \space made \space me \space neglect \space my \space finals, \space you \space made \space me \space neglect \space my \space family, \space and \space you \space made \space me \space neglect \space my \space sleep. \space This \space is \space more \space than \space just \space a \space game.}}$
 
 -
 
