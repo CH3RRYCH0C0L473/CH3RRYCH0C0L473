@@ -4,7 +4,7 @@
 
 
 
-<img align="left" width="600" height="412" alt="Removal-784-fotor-2026120421334" src="https://github.com/user-attachments/assets/586f32f0-16a9-4d2c-a334-eeaa699a09fc" /> "Dude, in the time I have played on the server with you, you made me neglect my finals, you made me neglect my family, and you made me neglect my sleep. This is more than just a game."
+<img align="left" width="600" height="206" alt="Removal-784-fotor-2026120421334" src="https://github.com/user-attachments/assets/586f32f0-16a9-4d2c-a334-eeaa699a09fc" /> "Dude, in the time I have played on the server with you, you made me neglect my finals, you made me neglect my family, and you made me neglect my sleep. This is more than just a game."
 
 Chocolate or the name of Pony I currently wear,
 Nicknames OK too, 16 y.o., She/Any, MBTI - INFP,
