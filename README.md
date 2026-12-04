@@ -28,7 +28,7 @@
 <br>
 <br>
 
-<h2 align="left">"Where is my friend Smiley?"
+<h2 align="left"><code style="color : magenta">"Where is my friend Smiley?"</code>
 <h2 align="right">"君の名前はきっとスマイリー"
 <h2 align="left">"Mm~ Have you seen Smiley?"
 <h2 align="right">"僕が勝手につけました"
