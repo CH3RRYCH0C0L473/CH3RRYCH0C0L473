@@ -1,4 +1,4 @@
-# <img width="40" height="40" alt="Book   quill - Item Texture-Photoroom-fotor-20261204152638 (1)" src="https://github.com/user-attachments/assets/3ce02716-e5a2-4d61-99e5-2879e3e05396" /> $\color{#83b3d6}\text{ *- "Dude, are you broke or am I worth nothing?"* }$
+# <img width="40" height="40" alt="Book   quill - Item Texture-Photoroom-fotor-20261204152638 (1)" src="https://github.com/user-attachments/assets/3ce02716-e5a2-4d61-99e5-2879e3e05396" /> $\color{#83b3d6}\text{*- "Dude, are you broke or am I worth nothing?"*}$
 
 <img width="1280" height="720" alt="Eggchan Github Banner" src="https://github.com/user-attachments/assets/c97e3977-4abf-4c8f-976f-71ade74e59aa" />
 
