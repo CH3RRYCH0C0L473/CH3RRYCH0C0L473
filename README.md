@@ -18,8 +18,8 @@
 <br>♡ ᵔᵕᵔ I'm not an Artist exactly- But I love drawing sometimes, <h4 align="center">I don't think it's too bad (｡･ω･｡)
 
   <br>
-<br>$\color{yellow}{\text{Might be Elliot(WAAPP), eggchan(Usmp), Astro(Dandy's world),}}$
-    $\color{yellow}{\text{YaoYao and Lan Yan(Genshin Impact) kin,}}$
+<br>Might be Elliot(WAAPP), eggchan(Usmp), Astro(Dandy's world),
+    YaoYao and Lan Yan(Genshin Impact) kin,
 <br>I'm not sure about it, though, lol,
 </p>
 <br>
@@ -30,28 +30,35 @@
     <br>
     <br>
 <p>
-<img align="left" width="450" height="309" alt="Removal-784-fotor-2026120421334" src="https://github.com/user-attachments/assets/586f32f0-16a9-4d2c-a334-eeaa699a09fc" /> <h2 align="right">$$\color{blue}{\text{"Dude, ~ in ~ the ~ time ~ I ~ have}}$$<br>$$\color{blue}{\text{played ~ on ~ the ~ server ~ with ~ you,}}$$<br>$$\color{blue}{\text{you ~ made ~ me ~ neglect ~ my ~ finals,}}$$<br>$$\color{blue}{\text{you ~ made ~ me ~ neglect ~ my ~ family,}}$$<br>$$\color{blue}{\text{and ~ you ~ made ~ me ~ neglect ~ my ~ sleep.}}$$<br>$$\color{blue}{\text{This ~ is ~ more ~ than ~ just ~ a ~ game."}}$$
+<img align="left" width="450" height="300" alt="Removal-784-fotor-2026120421334" src="https://github.com/user-attachments/assets/586f32f0-16a9-4d2c-a334-eeaa699a09fc" /> <h2 align="right">$$\color{blue}{\text{"Dude, ~ in ~ the ~ time ~ I ~ have}}$$<br>$$\color{blue}{\text{played ~ on ~ the ~ server ~ with ~ you,}}$$<br>$$\color{blue}{\text{you ~ made ~ me ~ neglect ~ my ~ finals,}}$$<br>$$\color{blue}{\text{you ~ made ~ me ~ neglect ~ my ~ family,}}$$<br>$$\color{blue}{\text{and ~ you ~ made ~ me ~ neglect ~ my ~ sleep.}}$$<br>$$\color{blue}{\text{This ~ is ~ more ~ than ~ just ~ a ~ game."}}$$
 </p>
 <br>
 <br>
 <br>
 
-<h5 align="left"> $\color{lightblue}{\text{"Where is my friend Smiley?"}}$
+<h2 align="left"> $\color{lightblue}{\text{"Where is my friend Smiley?"}}$
   <br> - Chocolate
-<h5 align="right"> $\color{lightgreen}{\text{"君の名前はきっとスマイリー"}}$
+  <br> (Me)
+</h2>
+<h2 align="right"> $\color{lightgreen}{\text{"君の名前はきっとスマイリー"}}$
   <br> Derek -
-<h5 align="left"> $\color{lightblue}{\text{"Mm~ Have you seen Smiley?"}}$
+  <br> (@LookOut1D)
+</h2>
+<h2 align="left"> $\color{lightblue}{\text{"Mm~ Have you seen Smiley?"}}$
   <br> - Chocolate
-<h5 align="right"> $\color{lightgreen}{\text{"僕が勝手につけました"}}$
+  <br> (Me (˶ᵔ ᵕ ᵔ˶)♡ )
+</h2>
+<h2 align="right"> $\color{lightgreen}{\text{"僕が勝手につけました"}}$
   <br> Derek -
+  <br> (@LookOut1D)
+</h2>
 <br>
   <br>
-<p>
-<img width="608" height="471" alt="image (1)" src="https://github.com/user-attachments/assets/b0c641f7-fcea-4633-b21f-c17950560517" />
+<p align="center">
+<img width="456" height="400" alt="image (1)" src="https://github.com/user-attachments/assets/b0c641f7-fcea-4633-b21f-c17950560517" />
 </p>
 <br>
   <br>
-<p>
-<h4 align="right">eggchan wasn't here (;´д｀)
+<p align="center">
+  eggchan wasn't here (;´д｀)
 </p>
-WIP,,
