@@ -1,4 +1,4 @@
-$\color{#83b3d6}\text{"Dude, are you broke or am I worth nothing?"}$
+$$\color{#83b3d6}\text{"Dude, are you broke or am I worth nothing?"}$$
 
 . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My Atabook](cherrychocolate.atabook.org) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. [My StrawPage](https://cherrychocolates.straw.page) . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
 
